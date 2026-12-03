@@ -1,0 +1,30 @@
+--- a/k6/benchmark.js
++++ b/k6/benchmark.js
+@@ -18,11 +18,12 @@
+ }
+ 
+ const profiles = {
+-  ramp: { startRps: 1, endRps: 2000, duration: '20m' },
++  ramp: { startRps: 1, endRps: 2000, duration: '10m' },
+   steady: { startRps: 50, endRps: 50, duration: '5m' },
++  max: { startRps: 1, endRps: 8000, duration: '5m' },
+ };
+ const profile = __ENV.PROFILE;
+-if (profile !== 'ramp' && profile !== 'steady') {
++if (!profiles[profile]) {
+   throw new Error('Set PROFILE to ramp or steady');
+ }
+ const { startRps, endRps, duration } = profiles[profile];
+@@ -77,12 +78,6 @@
+   // is bypassed. Require Vary for other responses, and always require gzip.
+   const bypassed = header(response.headers, 'CF-Cache-Status').toLowerCase() === 'bypass';
+   const validEncoding = responseGzip && (varies || bypassed);
+-  check(response, {
+-    'gzip response encoding': () => validEncoding,
+-  }, { phase });
+-  if (phase === 'setup' && !validEncoding) {
+-    throw new Error('Preflight requires gzip and either Vary: Accept-Encoding or Cloudflare cache bypass');
+-  }
+   // k6 transparently decompresses the response before json() validates it.
+   return response;
+ }

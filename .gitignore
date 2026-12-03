@@ -1,0 +1,4 @@
+# repositório oficial clonado por scripts/setup.sh
+/repo/
+# amostras brutas do k6 (até 85 MB por execução); regeneradas por scripts/run.sh
+results/*/samples.json.gz

@@ -1,0 +1,2 @@
+lrbench-fpm-1,0.01%,64.52MiB / 4GiB
+lrbench-mysql-1,0.48%,536.1MiB / 7.75GiB

@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 688 518" width="688" height="518" font-family="Inter, -apple-system, Segoe UI, Helvetica, Arial, sans-serif"><rect width="688" height="518" rx="10" fill="#0E1016"/><text x="24" y="34" fill="#F5F6FA" font-size="17" font-weight="600">Rampa de 1 a 2.000 req/s em 10 minutos</text><text x="24" y="54" fill="#8E94A6" font-size="12">Requisições bem-sucedidas por segundo, média de cada minuto</text><rect x="24" y="60" width="12" height="12" rx="3" fill="#e76624"/><text x="42" y="70" fill="#B0B5C4" font-size="13">Laravel Rust</text><rect x="166" y="60" width="12" height="12" rx="3" fill="#338ced"/><text x="184" y="70" fill="#B0B5C4" font-size="13">Laravel PHP · Octane</text><rect x="372" y="60" width="12" height="12" rx="3" fill="#00a888"/><text x="390" y="70" fill="#B0B5C4" font-size="13">Laravel PHP · FPM</text><svg x="24" y="92" width="640" height="380" viewBox="0 0 640 380" role="img" aria-labelledby="c-rampa" class="ht-chart-svg" font-family="Inter, -apple-system, Segoe UI, Helvetica, Arial, sans-serif">
+<title id="c-rampa">Requisições bem-sucedidas por segundo em cada minuto da rampa de 1 a 2.000 RPS</title>
+<line x1="56" y1="340.0" x2="624" y2="340.0" stroke="#232632"/>
+<text x="48" y="344.0" fill="#8E94A6" font-size="11" text-anchor="end">0</text>
+<line x1="56" y1="258.0" x2="624" y2="258.0" stroke="#232632"/>
+<text x="48" y="262.0" fill="#8E94A6" font-size="11" text-anchor="end">500</text>
+<line x1="56" y1="176.0" x2="624" y2="176.0" stroke="#232632"/>
+<text x="48" y="180.0" fill="#8E94A6" font-size="11" text-anchor="end">1.000</text>
+<line x1="56" y1="94.0" x2="624" y2="94.0" stroke="#232632"/>
+<text x="48" y="98.0" fill="#8E94A6" font-size="11" text-anchor="end">1.500</text>
+<line x1="56" y1="12.0" x2="624" y2="12.0" stroke="#232632"/>
+<text x="48" y="16.0" fill="#8E94A6" font-size="11" text-anchor="end">2.000</text>
+<text x="84.4" y="360" fill="#8E94A6" font-size="11" text-anchor="middle">1</text>
+<text x="141.2" y="360" fill="#8E94A6" font-size="11" text-anchor="middle">2</text>
+<text x="198.0" y="360" fill="#8E94A6" font-size="11" text-anchor="middle">3</text>
+<text x="254.8" y="360" fill="#8E94A6" font-size="11" text-anchor="middle">4</text>
+<text x="311.6" y="360" fill="#8E94A6" font-size="11" text-anchor="middle">5</text>
+<text x="368.4" y="360" fill="#8E94A6" font-size="11" text-anchor="middle">6</text>
+<text x="425.2" y="360" fill="#8E94A6" font-size="11" text-anchor="middle">7</text>
+<text x="482.0" y="360" fill="#8E94A6" font-size="11" text-anchor="middle">8</text>
+<text x="538.8" y="360" fill="#8E94A6" font-size="11" text-anchor="middle">9</text>
+<text x="595.6" y="360" fill="#8E94A6" font-size="11" text-anchor="middle">10</text>
+<text x="340.0" y="376" fill="#8E94A6" font-size="11" text-anchor="middle">minuto da rampa</text>
+<polyline points="84.4,323.4 141.2,290.7 198.0,257.9 254.8,225.1 311.6,192.3 368.4,159.5 425.2,126.7 482.0,94.0 538.8,61.2 595.6,28.4" fill="none" stroke="#8E94A6" stroke-width="1.5" stroke-dasharray="4 4"/>
+<line x1="66" y1="28.4" x2="90" y2="28.4" stroke="#8E94A6" stroke-width="1.5" stroke-dasharray="4 4"/>
+<text x="96" y="32.4" fill="#8E94A6" font-size="11">carga oferecida pelo k6</text>
+<polyline points="84.4,323.0 141.2,290.2 198.0,257.4 254.8,224.6 311.6,191.8 368.4,158.6 425.2,126.2 482.0,93.4 538.8,61.7 595.6,33.3" fill="none" stroke="#e76624" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="84.4" cy="323.0" r="4" fill="#e76624" stroke="#0E1016" stroke-width="2"><title>Laravel Rust · minuto 1: 103,8 req/s com sucesso, CPU média 7,3%, 0 falhas</title></circle>
+<circle cx="141.2" cy="290.2" r="4" fill="#e76624" stroke="#0E1016" stroke-width="2"><title>Laravel Rust · minuto 2: 303,7 req/s com sucesso, CPU média 15,8%, 0 falhas</title></circle>
+<circle cx="198.0" cy="257.4" r="4" fill="#e76624" stroke="#0E1016" stroke-width="2"><title>Laravel Rust · minuto 3: 503,5 req/s com sucesso, CPU média 16,4%, 0 falhas</title></circle>
+<circle cx="254.8" cy="224.6" r="4" fill="#e76624" stroke="#0E1016" stroke-width="2"><title>Laravel Rust · minuto 4: 703,5 req/s com sucesso, CPU média 18,9%, 0 falhas</title></circle>
+<circle cx="311.6" cy="191.8" r="4" fill="#e76624" stroke="#0E1016" stroke-width="2"><title>Laravel Rust · minuto 5: 903,4 req/s com sucesso, CPU média 20,7%, 0 falhas</title></circle>
+<circle cx="368.4" cy="158.6" r="4" fill="#e76624" stroke="#0E1016" stroke-width="2"><title>Laravel Rust · minuto 6: 1.106,0 req/s com sucesso, CPU média 22,8%, 0 falhas</title></circle>
+<circle cx="425.2" cy="126.2" r="4" fill="#e76624" stroke="#0E1016" stroke-width="2"><title>Laravel Rust · minuto 7: 1.303,7 req/s com sucesso, CPU média 25,1%, 0 falhas</title></circle>
+<circle cx="482.0" cy="93.4" r="4" fill="#e76624" stroke="#0E1016" stroke-width="2"><title>Laravel Rust · minuto 8: 1.503,6 req/s com sucesso, CPU média 27,7%, 0 falhas</title></circle>
+<circle cx="538.8" cy="61.7" r="4" fill="#e76624" stroke="#0E1016" stroke-width="2"><title>Laravel Rust · minuto 9: 1.696,9 req/s com sucesso, CPU média 33,1%, 0 falhas</title></circle>
+<circle cx="595.6" cy="33.3" r="4" fill="#e76624" stroke="#0E1016" stroke-width="2"><title>Laravel Rust · minuto 10: 1.870,3 req/s com sucesso, CPU média 36,7%, 0 falhas</title></circle>
+<text x="585.6" y="29.3" fill="#B0B5C4" font-size="12" text-anchor="end">Laravel Rust</text>
+<polyline points="84.4,323.0 141.2,304.8 198.0,314.4 254.8,313.5 311.6,314.4 368.4,315.6 425.2,317.9 482.0,318.2 538.8,319.9 595.6,321.5" fill="none" stroke="#338ced" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="84.4" cy="323.0" r="4" fill="#338ced" stroke="#0E1016" stroke-width="2"><title>Laravel PHP · Octane · minuto 1: 103,8 req/s com sucesso, CPU média 38,4%, 0 falhas</title></circle>
+<circle cx="141.2" cy="304.8" r="4" fill="#338ced" stroke="#0E1016" stroke-width="2"><title>Laravel PHP · Octane · minuto 2: 214,5 req/s com sucesso, CPU média 86,3%, 1865 falhas</title></circle>
+<circle cx="198.0" cy="314.4" r="4" fill="#338ced" stroke="#0E1016" stroke-width="2"><title>Laravel PHP · Octane · minuto 3: 156,3 req/s com sucesso, CPU média 101,1%, 8619 falhas</title></circle>
+<circle cx="254.8" cy="313.5" r="4" fill="#338ced" stroke="#0E1016" stroke-width="2"><title>Laravel PHP · Octane · minuto 4: 161,8 req/s com sucesso, CPU média 101,0%, 8296 falhas</title></circle>
+<circle cx="311.6" cy="314.4" r="4" fill="#338ced" stroke="#0E1016" stroke-width="2"><title>Laravel PHP · Octane · minuto 5: 156,1 req/s com sucesso, CPU média 101,0%, 8638 falhas</title></circle>
+<circle cx="368.4" cy="315.6" r="4" fill="#338ced" stroke="#0E1016" stroke-width="2"><title>Laravel PHP · Octane · minuto 6: 148,6 req/s com sucesso, CPU média 101,1%, 9085 falhas</title></circle>
+<circle cx="425.2" cy="317.9" r="4" fill="#338ced" stroke="#0E1016" stroke-width="2"><title>Laravel PHP · Octane · minuto 7: 134,9 req/s com sucesso, CPU média 101,1%, 9904 falhas</title></circle>
+<circle cx="482.0" cy="318.2" r="4" fill="#338ced" stroke="#0E1016" stroke-width="2"><title>Laravel PHP · Octane · minuto 8: 132,7 req/s com sucesso, CPU média 101,2%, 10044 falhas</title></circle>
+<circle cx="538.8" cy="319.9" r="4" fill="#338ced" stroke="#0E1016" stroke-width="2"><title>Laravel PHP · Octane · minuto 9: 122,6 req/s com sucesso, CPU média 101,3%, 10658 falhas</title></circle>
+<circle cx="595.6" cy="321.5" r="4" fill="#338ced" stroke="#0E1016" stroke-width="2"><title>Laravel PHP · Octane · minuto 10: 112,7 req/s com sucesso, CPU média 101,3%, 11237 falhas</title></circle>
+<text x="425.2" y="305.4" fill="#B0B5C4" font-size="12" text-anchor="middle">Laravel PHP · Octane</text>
+<polyline points="84.4,323.0 141.2,332.2 198.0,340.0 254.8,340.0 311.6,340.0 368.4,340.0 425.2,340.0 482.0,340.0 538.8,340.0 595.6,340.0" fill="none" stroke="#00a888" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="84.4" cy="323.0" r="4" fill="#00a888" stroke="#0E1016" stroke-width="2"><title>Laravel PHP · FPM · minuto 1: 103,8 req/s com sucesso, CPU média 43,5%, 0 falhas</title></circle>
+<circle cx="141.2" cy="332.2" r="4" fill="#00a888" stroke="#0E1016" stroke-width="2"><title>Laravel PHP · FPM · minuto 2: 47,6 req/s com sucesso, CPU média 98,9%, 11032 falhas</title></circle>
+<circle cx="198.0" cy="340.0" r="4" fill="#00a888" stroke="#0E1016" stroke-width="2"><title>Laravel PHP · FPM · minuto 3: 0,0 req/s com sucesso, CPU média 101,5%, 17981 falhas</title></circle>
+<circle cx="254.8" cy="340.0" r="4" fill="#00a888" stroke="#0E1016" stroke-width="2"><title>Laravel PHP · FPM · minuto 4: 0,0 req/s com sucesso, CPU média 101,5%, 17979 falhas</title></circle>
+<circle cx="311.6" cy="340.0" r="4" fill="#00a888" stroke="#0E1016" stroke-width="2"><title>Laravel PHP · FPM · minuto 5: 0,0 req/s com sucesso, CPU média 101,5%, 17986 falhas</title></circle>
+<circle cx="368.4" cy="340.0" r="4" fill="#00a888" stroke="#0E1016" stroke-width="2"><title>Laravel PHP · FPM · minuto 6: 0,0 req/s com sucesso, CPU média 101,2%, 17990 falhas</title></circle>
+<circle cx="425.2" cy="340.0" r="4" fill="#00a888" stroke="#0E1016" stroke-width="2"><title>Laravel PHP · FPM · minuto 7: 0,0 req/s com sucesso, CPU média 101,7%, 17986 falhas</title></circle>
+<circle cx="482.0" cy="340.0" r="4" fill="#00a888" stroke="#0E1016" stroke-width="2"><title>Laravel PHP · FPM · minuto 8: 0,0 req/s com sucesso, CPU média 101,4%, 17987 falhas</title></circle>
+<circle cx="538.8" cy="340.0" r="4" fill="#00a888" stroke="#0E1016" stroke-width="2"><title>Laravel PHP · FPM · minuto 9: 0,0 req/s com sucesso, CPU média 101,8%, 17981 falhas</title></circle>
+<circle cx="595.6" cy="340.0" r="4" fill="#00a888" stroke="#0E1016" stroke-width="2"><title>Laravel PHP · FPM · minuto 10: 0,0 req/s com sucesso, CPU média 102,2%, 17982 falhas</title></circle>
+<text x="425.2" y="334.0" fill="#B0B5C4" font-size="12" text-anchor="middle">Laravel PHP · FPM</text>
+</svg><text x="24" y="502" fill="#8E94A6" font-size="11">1 vCPU e 4 GiB por container · Docker local, Apple M5 · k6, script do benchmark oficial do Laravel</text></svg>

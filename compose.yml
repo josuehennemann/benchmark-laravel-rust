@@ -1,0 +1,68 @@
+name: lrbench
+x-limits: &limits
+  cpus: "1"
+  mem_limit: 4g
+x-dbenv: &phpenv
+  APP_ENV: production
+  APP_DEBUG: "false"
+  APP_KEY: "base64:s5A19ugUStmXdYLFXT+DyHODvivZRbVBqzSg33bPfN4="
+  LOG_CHANNEL: stderr
+  LOG_LEVEL: warning
+  DB_CONNECTION: mysql
+  DB_HOST: mysql
+  DB_PORT: "3306"
+  DB_USERNAME: root
+  DB_PASSWORD: bench
+  SESSION_DRIVER: array
+  CACHE_STORE: array
+services:
+  mysql:
+    image: mysql:8.4
+    environment:
+      MYSQL_ROOT_PASSWORD: bench
+    command: --max-connections=500
+    volumes:
+      - ./initdb:/docker-entrypoint-initdb.d:ro
+    healthcheck:
+      test: ["CMD","mysqladmin","ping","-pbench","--silent"]
+      interval: 3s
+      retries: 40
+  rust:
+    build: { context: repo, dockerfile: ../docker/rust.Dockerfile }
+    <<: *limits
+    environment:
+      APP_ENV: production
+      APP_DEBUG: "false"
+      APP_KEY: "base64:s5A19ugUStmXdYLFXT+DyHODvivZRbVBqzSg33bPfN4="
+      APP_URL: http://rust:8000
+      LOG_CHANNEL: stderr
+      LOG_LEVEL: warning
+      DB_CONNECTION: mysql
+      DATABASE_URL: mysql://root:bench@mysql:3306/chirper_rust
+      DB_MAX_CONNECTIONS: "20"
+      HOST: 0.0.0.0
+      PORT: "8000"
+    depends_on: { mysql: { condition: service_healthy } }
+    profiles: [rust]
+  octane:
+    build: { context: ., dockerfile: docker/octane.Dockerfile }
+    <<: *limits
+    environment:
+      <<: *phpenv
+      APP_URL: http://octane:8000
+      DB_DATABASE: chirper_octane
+      OCTANE_SERVER: frankenphp
+      OCTANE_WORKERS: "4"
+      BENCHMARK_CPU_PROFILE: "false"
+    command: ["sh","-c","php artisan config:cache && php artisan route:cache && php artisan migrate --force && exec php artisan octane:start --server=frankenphp --host=0.0.0.0 --port=8000 --workers=4 --max-requests=10000"]
+    depends_on: { mysql: { condition: service_healthy } }
+    profiles: [octane]
+  fpm:
+    build: { context: ., dockerfile: docker/fpm.Dockerfile }
+    <<: *limits
+    environment:
+      <<: *phpenv
+      APP_URL: http://fpm:8000
+      DB_DATABASE: chirper_fpm
+    depends_on: { mysql: { condition: service_healthy } }
+    profiles: [fpm]

@@ -1,0 +1,2 @@
+lrbench-rust-1,0.01%,6.773MiB / 4GiB
+lrbench-mysql-1,2.43%,463.5MiB / 7.75GiB

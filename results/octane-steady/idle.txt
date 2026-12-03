@@ -1,0 +1,2 @@
+lrbench-octane-1,0.71%,128.7MiB / 4GiB
+lrbench-mysql-1,0.56%,465.5MiB / 7.75GiB

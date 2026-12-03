@@ -1,0 +1,424 @@
+[
+ {
+  "app": "fpm",
+  "profile": "ramp",
+  "idle": {
+   "cpu": 0.01,
+   "mem_mib": 64.5
+  },
+  "requests_ok": 9090,
+  "requests_failed": 156123,
+  "dropped_iterations": 435082,
+  "best_window_rps": 187.1,
+  "best_window_start_s": 50,
+  "lat_window_rps": 187.1,
+  "p50": 4.4,
+  "p95": 6.3,
+  "p99": 28.3,
+  "cpu_avg": 95.8,
+  "cpu_max": 131.3,
+  "cpu_median": 100.0,
+  "cpu_p95": 108.3,
+  "mem_avg_mib": 107.5,
+  "mem_max_mib": 119.2,
+  "mysql_cpu_avg": 11.7,
+  "mysql_cpu_max": 28.89,
+  "samples": 1211,
+  "per_minute": [
+   {
+    "min": 0,
+    "cpu_avg": 43.5,
+    "mem_max": 67.2,
+    "ok_rps": 103.8,
+    "fail": 0
+   },
+   {
+    "min": 1,
+    "cpu_avg": 98.9,
+    "mem_max": 101.9,
+    "ok_rps": 47.6,
+    "fail": 11032
+   },
+   {
+    "min": 2,
+    "cpu_avg": 101.5,
+    "mem_max": 112.5,
+    "ok_rps": 0.0,
+    "fail": 17981
+   },
+   {
+    "min": 3,
+    "cpu_avg": 101.5,
+    "mem_max": 116.4,
+    "ok_rps": 0.0,
+    "fail": 17979
+   },
+   {
+    "min": 4,
+    "cpu_avg": 101.5,
+    "mem_max": 117.2,
+    "ok_rps": 0.0,
+    "fail": 17986
+   },
+   {
+    "min": 5,
+    "cpu_avg": 101.2,
+    "mem_max": 117.6,
+    "ok_rps": 0.0,
+    "fail": 17990
+   },
+   {
+    "min": 6,
+    "cpu_avg": 101.7,
+    "mem_max": 119.1,
+    "ok_rps": 0.0,
+    "fail": 17986
+   },
+   {
+    "min": 7,
+    "cpu_avg": 101.4,
+    "mem_max": 119.2,
+    "ok_rps": 0.0,
+    "fail": 17987
+   },
+   {
+    "min": 8,
+    "cpu_avg": 101.8,
+    "mem_max": 117.9,
+    "ok_rps": 0.0,
+    "fail": 17981
+   },
+   {
+    "min": 9,
+    "cpu_avg": 102.2,
+    "mem_max": 118.5,
+    "ok_rps": 0.0,
+    "fail": 17982
+   },
+   {
+    "min": 10,
+    "cpu_avg": 102.1,
+    "mem_max": 118.5,
+    "ok_rps": 0.0,
+    "fail": 1219
+   }
+  ]
+ },
+ {
+  "app": "fpm",
+  "profile": "steady",
+  "idle": {
+   "cpu": 0.02,
+   "mem_mib": 64.0
+  },
+  "requests_ok": 15000,
+  "requests_failed": 0,
+  "dropped_iterations": 0,
+  "best_window_rps": 50.1,
+  "best_window_start_s": 0,
+  "lat_window_rps": 50.1,
+  "p50": 7.4,
+  "p95": 10.8,
+  "p99": 12.6,
+  "cpu_avg": 31.5,
+  "cpu_max": 60.81,
+  "cpu_median": 30.9,
+  "cpu_p95": 35.7,
+  "mem_avg_mib": 65.6,
+  "mem_max_mib": 67.2,
+  "mysql_cpu_avg": 5.0,
+  "mysql_cpu_max": 10.93,
+  "samples": 600,
+  "cpu_ms_per_req": 6.3
+ },
+ {
+  "app": "octane",
+  "profile": "ramp",
+  "idle": {
+   "cpu": 1.06,
+   "mem_mib": 141.5
+  },
+  "requests_ok": 87175,
+  "requests_failed": 79062,
+  "dropped_iterations": 434059,
+  "best_window_rps": 286.7,
+  "best_window_start_s": 80,
+  "lat_window_rps": 286.7,
+  "p50": 3.5,
+  "p95": 5.4,
+  "p99": 28.9,
+  "cpu_avg": 93.6,
+  "cpu_max": 115.6,
+  "cpu_median": 100.4,
+  "cpu_p95": 104.7,
+  "mem_avg_mib": 267.8,
+  "mem_max_mib": 303.1,
+  "mysql_cpu_avg": 8.9,
+  "mysql_cpu_max": 17.18,
+  "samples": 1210,
+  "per_minute": [
+   {
+    "min": 0,
+    "cpu_avg": 38.4,
+    "mem_max": 160.2,
+    "ok_rps": 103.8,
+    "fail": 0
+   },
+   {
+    "min": 1,
+    "cpu_avg": 86.3,
+    "mem_max": 254.6,
+    "ok_rps": 214.5,
+    "fail": 1865
+   },
+   {
+    "min": 2,
+    "cpu_avg": 101.1,
+    "mem_max": 292.1,
+    "ok_rps": 156.3,
+    "fail": 8619
+   },
+   {
+    "min": 3,
+    "cpu_avg": 101.0,
+    "mem_max": 302.4,
+    "ok_rps": 161.8,
+    "fail": 8296
+   },
+   {
+    "min": 4,
+    "cpu_avg": 101.0,
+    "mem_max": 303.1,
+    "ok_rps": 156.1,
+    "fail": 8638
+   },
+   {
+    "min": 5,
+    "cpu_avg": 101.1,
+    "mem_max": 296.0,
+    "ok_rps": 148.6,
+    "fail": 9085
+   },
+   {
+    "min": 6,
+    "cpu_avg": 101.1,
+    "mem_max": 297.1,
+    "ok_rps": 134.9,
+    "fail": 9904
+   },
+   {
+    "min": 7,
+    "cpu_avg": 101.2,
+    "mem_max": 301.3,
+    "ok_rps": 132.7,
+    "fail": 10044
+   },
+   {
+    "min": 8,
+    "cpu_avg": 101.3,
+    "mem_max": 295.3,
+    "ok_rps": 122.6,
+    "fail": 10658
+   },
+   {
+    "min": 9,
+    "cpu_avg": 101.3,
+    "mem_max": 291.9,
+    "ok_rps": 112.7,
+    "fail": 11237
+   },
+   {
+    "min": 10,
+    "cpu_avg": 99.7,
+    "mem_max": 290.8,
+    "ok_rps": 8.9,
+    "fail": 716
+   }
+  ]
+ },
+ {
+  "app": "octane",
+  "profile": "steady",
+  "idle": {
+   "cpu": 0.71,
+   "mem_mib": 128.7
+  },
+  "requests_ok": 14996,
+  "requests_failed": 0,
+  "dropped_iterations": 0,
+  "best_window_rps": 50.1,
+  "best_window_start_s": 0,
+  "lat_window_rps": 50.1,
+  "p50": 7.5,
+  "p95": 17.7,
+  "p99": 28.0,
+  "cpu_avg": 29.0,
+  "cpu_max": 87.88,
+  "cpu_median": 27.7,
+  "cpu_p95": 38.8,
+  "mem_avg_mib": 150.1,
+  "mem_max_mib": 154.3,
+  "mysql_cpu_avg": 3.6,
+  "mysql_cpu_max": 17.64,
+  "samples": 599,
+  "cpu_ms_per_req": 5.8
+ },
+ {
+  "app": "rust",
+  "profile": "max",
+  "idle": {
+   "cpu": 0.05,
+   "mem_mib": 7.4
+  },
+  "requests_ok": 545622,
+  "requests_failed": 0,
+  "dropped_iterations": 654523,
+  "best_window_rps": 2891.3,
+  "best_window_start_s": 120,
+  "lat_window_rps": 2891.3,
+  "p50": 438.4,
+  "p95": 876.8,
+  "p99": 1402.8,
+  "cpu_avg": 75.9,
+  "cpu_max": 121.15,
+  "cpu_median": 99.6,
+  "cpu_p95": 102.8,
+  "mem_avg_mib": 114.8,
+  "mem_max_mib": 169.4,
+  "mysql_cpu_avg": 35.0,
+  "mysql_cpu_max": 57.35,
+  "samples": 601
+ },
+ {
+  "app": "rust",
+  "profile": "ramp",
+  "idle": {
+   "cpu": 0.01,
+   "mem_mib": 6.7
+  },
+  "requests_ok": 599897,
+  "requests_failed": 0,
+  "dropped_iterations": 399,
+  "best_window_rps": 1953.4,
+  "best_window_start_s": 580,
+  "lat_window_rps": 1953.4,
+  "p50": 0.4,
+  "p95": 1.0,
+  "p99": 3.8,
+  "cpu_avg": 22.5,
+  "cpu_max": 73.84,
+  "cpu_median": 21.6,
+  "cpu_p95": 37.1,
+  "mem_avg_mib": 24.7,
+  "mem_max_mib": 58.8,
+  "mysql_cpu_avg": 12.5,
+  "mysql_cpu_max": 49.18,
+  "samples": 1199,
+  "per_minute": [
+   {
+    "min": 0,
+    "cpu_avg": 7.3,
+    "mem_max": 15.1,
+    "ok_rps": 103.8,
+    "fail": 0
+   },
+   {
+    "min": 1,
+    "cpu_avg": 15.8,
+    "mem_max": 20.3,
+    "ok_rps": 303.7,
+    "fail": 0
+   },
+   {
+    "min": 2,
+    "cpu_avg": 16.4,
+    "mem_max": 20.2,
+    "ok_rps": 503.5,
+    "fail": 0
+   },
+   {
+    "min": 3,
+    "cpu_avg": 18.9,
+    "mem_max": 20.2,
+    "ok_rps": 703.5,
+    "fail": 0
+   },
+   {
+    "min": 4,
+    "cpu_avg": 20.7,
+    "mem_max": 20.2,
+    "ok_rps": 903.4,
+    "fail": 0
+   },
+   {
+    "min": 5,
+    "cpu_avg": 22.8,
+    "mem_max": 20.2,
+    "ok_rps": 1106.0,
+    "fail": 0
+   },
+   {
+    "min": 6,
+    "cpu_avg": 25.1,
+    "mem_max": 20.2,
+    "ok_rps": 1303.7,
+    "fail": 0
+   },
+   {
+    "min": 7,
+    "cpu_avg": 27.7,
+    "mem_max": 20.4,
+    "ok_rps": 1503.6,
+    "fail": 0
+   },
+   {
+    "min": 8,
+    "cpu_avg": 33.1,
+    "mem_max": 58.8,
+    "ok_rps": 1696.9,
+    "fail": 0
+   },
+   {
+    "min": 9,
+    "cpu_avg": 36.7,
+    "mem_max": 58.8,
+    "ok_rps": 1870.3,
+    "fail": 0
+   },
+   {
+    "min": 10,
+    "cpu_avg": 33.3,
+    "mem_max": 58.0,
+    "ok_rps": 0.0,
+    "fail": 0
+   }
+  ]
+ },
+ {
+  "app": "rust",
+  "profile": "steady",
+  "idle": {
+   "cpu": 0.01,
+   "mem_mib": 6.8
+  },
+  "requests_ok": 14999,
+  "requests_failed": 0,
+  "dropped_iterations": 0,
+  "best_window_rps": 50.1,
+  "best_window_start_s": 0,
+  "lat_window_rps": 50.1,
+  "p50": 1.7,
+  "p95": 3.9,
+  "p99": 6.9,
+  "cpu_avg": 4.5,
+  "cpu_max": 6.43,
+  "cpu_median": 4.4,
+  "cpu_p95": 5.6,
+  "mem_avg_mib": 13.5,
+  "mem_max_mib": 14.4,
+  "mysql_cpu_avg": 3.8,
+  "mysql_cpu_max": 11.83,
+  "samples": 600,
+  "cpu_ms_per_req": 0.9
+ }
+]

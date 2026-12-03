@@ -1,0 +1,33 @@
+# 79066 linhas de aviso do k6 (level=warning) removidas deste arquivo; o resumo abaixo está completo.
+
+
+  █ TOTAL RESULTS 
+
+    checks_total.......: 166237 274.755829/s
+    checks_succeeded...: 52.44% 87175 out of 166237
+    checks_failed......: 47.55% 79062 out of 166237
+
+    ✗ valid full feed page
+      ↳  48% — ✓ 64063 / ✗ 68920
+    ✗ correct chirp detail
+      ↳  69% — ✓ 23112 / ✗ 10142
+
+    HTTP
+    http_req_duration..............: avg=4.49s min=748.95µs med=4.99s max=5.12s p(50)=4.99s p(90)=5s    p(95)=5s    p(99)=5s
+      { expected_response:true }...: avg=4.04s min=748.95µs med=4.99s max=5.02s p(50)=4.99s p(90)=4.99s p(95)=4.99s p(99)=5s
+    http_req_failed................: 47.55% 79062 out of 166239
+    http_reqs......................: 166239 274.759134/s
+
+    EXECUTION
+    dropped_iterations.............: 434059 717.410927/s
+    iteration_duration.............: avg=4.49s min=824.12µs med=5s    max=5.12s p(50)=5s    p(90)=5s    p(95)=5s    p(99)=5s
+    iterations.....................: 166237 274.755829/s
+    vus............................: 23     min=0               max=1500
+    vus_max........................: 1500   min=200             max=1500
+
+    NETWORK
+    data_received..................: 77 MB  128 kB/s
+    data_sent......................: 22 MB  36 kB/s
+
+
+

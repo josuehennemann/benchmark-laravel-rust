@@ -1,0 +1,29 @@
+
+
+  █ TOTAL RESULTS 
+
+    checks_total.......: 15000   49.991048/s
+    checks_succeeded...: 100.00% 15000 out of 15000
+    checks_failed......: 0.00%   0 out of 15000
+
+    ✓ valid full feed page
+    ✓ correct chirp detail
+
+    HTTP
+    http_req_duration..............: avg=7.43ms min=2.37ms med=7.37ms max=180.58ms p(50)=7.37ms p(90)=9.46ms  p(95)=10.65ms p(99)=15.32ms
+      { expected_response:true }...: avg=7.43ms min=2.37ms med=7.37ms max=180.58ms p(50)=7.37ms p(90)=9.46ms  p(95)=10.65ms p(99)=15.32ms
+    http_req_failed................: 0.00%  0 out of 15002
+    http_reqs......................: 15002  49.997713/s
+
+    EXECUTION
+    iteration_duration.............: avg=8.01ms min=2.54ms med=7.91ms max=183.75ms p(50)=7.91ms p(90)=10.25ms p(95)=11.64ms p(99)=16.86ms
+    iterations.....................: 15000  49.991048/s
+    vus............................: 0      min=0          max=5  
+    vus_max........................: 200    min=200        max=200
+
+    NETWORK
+    data_received..................: 168 MB 561 kB/s
+    data_sent......................: 1.9 MB 6.4 kB/s
+
+
+
